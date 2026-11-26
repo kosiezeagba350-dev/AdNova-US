@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.db
+.env
+.env.*
+*.swp
+node_modules/
+.next/
